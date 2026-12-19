@@ -5,7 +5,7 @@
 
 `default_nettype none
 
-module tt_um_example (
+module tt_um_mazza_cycas_1 (
 `ifdef USE_POWER_PINS
     input  wire       VGND,
     input  wire       VDPWR,    // 1.2v power supply
